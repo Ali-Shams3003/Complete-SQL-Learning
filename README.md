@@ -1,328 +1,69 @@
-# Complete-SQL-Learning
+# SQL Basics to Advanced
 
-A structured collection of SQL notes, commands, queries, examples, and practical database operations. This repository covers SQL concepts from the fundamentals to more advanced querying techniques.
+This repository contains SQL notes, commands, queries, and practical examples covering SQL from basic to advanced levels. It is created to understand SQL, relational databases, and different database operations step by step.
 
-The goal of this repository is to build a strong understanding of Structured Query Language (SQL), relational databases, data manipulation, data retrieval, and database management through practical examples.
+The repository includes explanations of SQL concepts along with syntax and practical examples to help beginners learn and practice SQL.
 
-📚 Table of Contents
+## Introduction to SQL
 
-Introduction to SQL
+This section covers the basics of databases, DBMS, RDBMS, and SQL. It explains how SQL is used to create, store, retrieve, update, and delete data from relational databases.
 
-SQL Data Types
+## SQL Data Types
 
-Types of SQL Commands
+This section explains different SQL data types used to store information in database tables, including CHAR, VARCHAR, INT, BIGINT, FLOAT, DOUBLE, BOOLEAN, DATE, TIME, and other commonly used types.
 
-Data Definition Language (DDL)
+## Types of SQL Commands
 
-Data Query Language (DQL)
+SQL commands are divided into five main categories: DDL (Data Definition Language), DQL (Data Query Language), DML (Data Manipulation Language), DCL (Data Control Language), and TCL (Transaction Control Language). This section explains their purposes and commonly used commands.
 
-Data Manipulation Language (DML)
+## Data Definition Language (DDL)
 
-Data Control Language (DCL)
+DDL is used to create and manage database structures. This section covers CREATE, ALTER, DROP, TRUNCATE, RENAME, and commands related to indexes and constraints.
 
-Transaction Control Language (TCL)
+## Data Query Language (DQL)
 
-SQL Joins
+DQL is used to retrieve data from database tables. This section covers SELECT, WHERE, DISTINCT, AND, OR, NOT, LIKE, IN, BETWEEN, IS NULL, ORDER BY, GROUP BY, and HAVING. It also includes aggregate functions such as COUNT(), SUM(), AVG(), MAX(), and MIN().
 
-SQL Set Operations
+## Data Manipulation Language (DML)
 
-SQL Subqueries
+DML is used to manage the records stored in database tables. This section covers INSERT, UPDATE, and DELETE commands with practical examples.
 
-1. Introduction to SQL
+## Data Control Language (DCL)
 
-What is a Database?
+DCL is used to manage database permissions and access control. This section explains GRANT and REVOKE commands and their role in database security.
 
-What is DBMS?
+## Transaction Control Language (TCL)
 
-What is RDBMS?
+TCL is used to manage database transactions and maintain data consistency. This section covers COMMIT, ROLLBACK, and SAVEPOINT with practical examples.
 
-What is SQL?
+## SQL Joins
 
-SQL vs MySQL
+SQL Joins are used to combine data from multiple tables based on related columns. This section explains INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN, and SELF JOIN with examples.
 
-CRUD Operations:
+## SQL Set Operations
 
-CREATE
+Set operations are used to combine the results of multiple SELECT queries. This section covers UNION, UNION ALL, INTERSECT, and EXCEPT, along with the differences between set operations and joins.
 
-READ
+## SQL Subqueries
 
-UPDATE
+Subqueries are queries written inside another SQL query. This section explains how to use subqueries for filtering, comparison, and retrieving data, along with practical examples and comparisons between subqueries and joins.
 
-DELETE
+## Tools and Technologies
 
-2. SQL Data Types
+The examples and queries in this repository are intended for learning SQL and database operations. PostgreSQL and pgAdmin 4 are used for practicing and executing queries.
 
-Understanding different data types used to store information in database columns.
+## Purpose of This Repository
 
-Topics include:
+The main purpose of this repository is to build a strong foundation in SQL and understand how relational databases work. It will also serve as a personal reference for SQL commands, syntax, and practical database operations.
 
-CHAR
+## Author
 
-VARCHAR
+**Mohammad Ali Shams**
 
-BLOB
+GitHub: [Ali-Shams3003](https://github.com/Ali-Shams3003)
 
-INT
+LinkedIn: [Mohammad Ali Shams](https://linkedin.com/in/mohammad-ali-shams-6a0a372a6/)
 
-TINYINT
+---
 
-BIGINT
-
-BIT
-
-FLOAT
-
-DOUBLE
-
-BOOLEAN
-
-DATE
-
-TIME
-
-YEAR
-
-UNSIGNED
-
-3. Types of SQL Commands
-
-SQL commands are categorized into five major groups:
-
-Category
-
-Full Form
-
-Main Commands
-
-DDL
-
-Data Definition Language
-
-CREATE, ALTER, DROP, TRUNCATE, RENAME
-
-DQL
-
-Data Query Language
-
-SELECT
-
-DML
-
-Data Manipulation Language
-
-INSERT, UPDATE, DELETE
-
-DCL
-
-Data Control Language
-
-GRANT, REVOKE
-
-TCL
-
-Transaction Control Language
-
-COMMIT, ROLLBACK, SAVEPOINT
-
-4. Data Definition Language (DDL)
-
-DDL commands are used to define and manage the structure of database objects.
-
-Topics covered:
-
-CREATE TABLE
-
-ALTER TABLE
-
-DROP TABLE
-
-CREATE INDEX
-
-DROP INDEX
-
-CREATE CONSTRAINT
-
-DROP CONSTRAINT
-
-TRUNCATE TABLE
-
-5. Data Query Language (DQL)
-
-DQL focuses on retrieving information from databases using SELECT statements.
-
-Topics covered:
-
-SELECT
-
-SELECT DISTINCT
-
-WHERE
-
-AND, OR, NOT
-
-Comparison Operators
-
-LIKE
-
-IN
-
-BETWEEN
-
-IS NULL
-
-AS (Aliases)
-
-ORDER BY
-
-ASC and DESC
-
-Sorting by Multiple Columns
-
-Sorting NULL Values
-
-GROUP BY
-
-HAVING
-
-Aggregate Functions:
-
-COUNT()
-
-SUM()
-
-AVG()
-
-MAX()
-
-MIN()
-
-6. Data Manipulation Language (DML)
-
-DML commands are used to insert, modify, and delete records within database tables.
-
-Topics covered:
-
-INSERT
-
-UPDATE
-
-DELETE
-
-7. Data Control Language (DCL)
-
-DCL manages database access permissions and security.
-
-Topics covered:
-
-GRANT
-
-REVOKE
-
-Database Access Control
-
-User Permissions
-
-Database Security
-
-8. Transaction Control Language (TCL)
-
-TCL commands manage database transactions and help maintain data consistency and integrity.
-
-Topics covered:
-
-COMMIT
-
-ROLLBACK
-
-SAVEPOINT
-
-ROLLBACK TO SAVEPOINT
-
-Transaction Management
-
-9. SQL Joins
-
-SQL Joins combine rows from multiple tables based on related columns.
-
-Types of Joins:
-
-INNER JOIN
-
-OUTER JOIN
-
-LEFT OUTER JOIN
-
-RIGHT OUTER JOIN
-
-FULL OUTER JOIN
-
-CROSS JOIN
-
-SELF JOIN
-
-Practical examples using related tables such as Customers, Orders, Students, Courses, and Employees.
-
-10. SQL Set Operations
-
-Set operations combine or manipulate the results of multiple SELECT queries.
-
-Topics covered:
-
-UNION
-
-INTERSECT
-
-EXCEPT (MINUS)
-
-UNION ALL
-
-Also includes a comparison between Set Operations and Joins.
-
-11. SQL Subqueries
-
-Subqueries, also known as nested queries, allow one SQL query to use the result of another query.
-
-Topics covered:
-
-Introduction to Subqueries
-
-Subquery Syntax
-
-Nested Queries
-
-Subqueries with WHERE
-
-Subqueries with Comparison Operators
-
-Practical Examples
-
-Differences Between Subqueries and Joins
-
-🛠️ Tools and Technologies
-
-SQL: Structured Query Language
-
-Database Management System: PostgreSQL
-
-Database GUI: pgAdmin 4
-
-🎯 Learning Objectives
-
-Understand database and relational database concepts.
-
-Learn SQL syntax and commonly used data types.
-
-Perform CRUD operations.
-
-Create and manage database tables.
-
-Retrieve and filter data efficiently.
-
-Understand different SQL command categories.
-
-Work with multiple tables using joins.
-
-Perform complex queries using set operations and subqueries.
-
-Understand database transactions and access control.
-
+*This repository is part of my continuous learning journey in SQL and Database Management Systems (DBMS).*
